@@ -61,9 +61,7 @@ Junior Developer and student of Intelligent Computing Engineering at Universidad
 
 ## GitHub Stats
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=BraulioPy&theme=github-dark-blue&hide_border=true" />
-</p>
+[![GitHub Streak](https://streak-stats.demolab.com?user=BraulioPy&theme=ocean-dark)](https://git.io/streak-stats)
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BraulioPy&layout=compact&theme=github_dark&hide_border=true&langs_count=6&cache_seconds=1800" />
