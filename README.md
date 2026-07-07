@@ -52,9 +52,9 @@ Junior Developer and student of Intelligent Computing Engineering at Universidad
 
 | Project | Description | Stack |
 |---|---|---|
-| [EduKT](https://github.com/BraulioPy) | Educational management platform with roles, file uploads and dashboards | .NET 10, EF Core, MediatR, Razor, Supabase |
+| [EduKT](https://github.com/BraulioPy/EduKT) | Educational management platform with roles, file uploads and dashboards | .NET 10, EF Core, MediatR, Razor, Supabase |
 | [Boletiland CRUD](https://github.com/BraulioPy/boletiland-crud) | Products & purchases CRUD with Excel export | Laravel, Vue 3, MySQL |
-| [Memorama](https://github.com/BraulioPy) | Desktop memory game with Clean Architecture | C#, .NET Framework, MaterialSkin |
+| [Memorama](https://github.com/BraulioPy/Memorama) | Desktop memory game with Clean Architecture | C#, .NET Framework, MaterialSkin |
 | [MiCorazon](https://github.com/BraulioPy) | Heart rate tracker mobile app | Flutter, Dart |
 
 ---
