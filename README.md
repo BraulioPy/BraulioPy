@@ -1,7 +1,7 @@
 ![banner](./banner.svg)
 # Hi, I'm Braulio Alcántara 👋
 
-Junior Developer and student of Intelligent Computing Engineering at Universidad Autónoma de Aguascalientes. I build full-stack applications focused on clean architecture and good practices. Currently part of the IT team at *Boletiland* and always working on personal projects to keep growing.
+Junior Developer and student of Intelligent Computing Engineering at Universidad Autónoma de Aguascalientes. I build full-stack applications focused on clean architecture and good practices.
 
 ---
 
